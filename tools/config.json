@@ -1,0 +1,33 @@
+{
+ "n": 5092,
+ "name": "Animated Pixel Art Chronicler",
+ "function": "animated pixel art chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#ffd670",
+ "layout": "reel",
+ "port": 50920,
+ "defaults": [
+  40.0,
+  10.0,
+  3.0,
+  9.0
+ ],
+ "result": [
+  30.0,
+  3.33,
+  37.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (pixel animations)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 30 h20 v20 H30 Z M50 50 h20 v20 H50 Z M70 30 h20 v20 H70 Z M30 70 h20 v20 H30 Z M70 70 h20 v20 H70 Z\" fill=\"#ffd670\" opacity=\"0.75\"/><path d=\"M50 30 h20 v20 H50 Z M30 50 h20 v20 H30 Z M70 50 h20 v20 H70 Z M50 70 h20 v20 H50 Z\" fill=\"none\" stroke=\"#ffd670\" stroke-width=\"4\"/></svg>"
+}
